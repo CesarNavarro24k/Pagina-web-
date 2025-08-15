@@ -1,0 +1,29 @@
+h1 {color: rgb(255, 0, 30); text-align: center; font-size: 35px; }
+h2 { font-size: 25px;}
+body {background-color: aqua; font-family: Georgia, 'Times New Roman', Times, serif; }
+
+img {
+    width: 250px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 50px;
+}
+.imagen{
+margin-left: 100px; 
+}
+
+.cuadro-boton {
+    background-color: #142331; /* azul oscuro */
+    padding: 10px;
+    display: inline-block;
+    border-radius: 4px; /* opcional: bordes redondeados */
+}
+
+.boton {
+    color: rgb(221, 236, 10);
+    text-decoration: none;
+    background-color: #91aa00;
+    padding: 10px 10px;
+    border-radius: 2px;
+    display: inline-block;
+}
